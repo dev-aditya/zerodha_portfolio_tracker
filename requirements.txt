@@ -1,0 +1,10 @@
+gspread
+google-auth
+kiteconnect
+pandas
+python-dotenv
+yfinance
+oauth2client
+requests
+matplotlib
+seaborn

@@ -1,0 +1,5 @@
+.env
+portfolio_tracker.log
+__pycache__/
+.venv/
+credentials.json
